@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="../css/estilos.css">
+    <script src="../js/clases.js"></script>
+    <script src="../js/funciones.js"></script>
+    <title>Obligatorio 2 - Anderson Bruno</title>
+  </head>
+
+  <body>
+    <header>
+      <img src="img/logoTusReclamos.png" alt="Logo Tus Reclamos">
+      <nav>
+        <ul>
+          <li id="mostrarGestionReclamos"><a href="#idGestionReclamos">Principal</a></li>
+          <li id="mostrarReclamosIngresados"><a href="#idReclamosIngresados">Ver Reclamos</a></li>
+          <li id="mostrarEstadisticas"><a href="#idEstadisticas">Estadísticas</a></li>
+          <li id="mostrarAgregarEmpresa"><a href="#idAgregarEmpresa">Agregar Empresa</a></li>
+        </ul>
+      </nav>
+
+      <div id="buscadorSuperior">
+        <input type="text" id="idText">
+        <button id="btnBuscador">
+          <img src="img/buscador.png" alt="Imagen de Lupa">
+        </button>
+      </div>
+    </header>
+    <!-- ============================================= PANTALLA INICIO GESTION RECLAMOS   ========================================= -->
+
+    <section id="idGestionReclamos">
+      <h2>Sitio para la gestión de reclamos</h2>
+      <h3>
+        Este sitio permite ingresar reclamos o quejas y realizar diversas
+        consultas
+      </h3>
+      <p>
+        Sitio desarrollado en el curso de Programacion 1 - 1er semestre 2023 -
+        Universidad ORT Uruguay por:
+      </p>
+
+      <div id="datosEquipo">
+        <div id="estudianteUno" class="datoEstudiante">
+          <a id="imgEstudiante" href="img/andersonfinal.jpeg" target="_blank">
+            <img src="img/andersonfinal.jpeg" alt="Imagen estudiante" width="600" height="600">
+          </a>
+          <p>Anderson Bruno 314202</p>
+        </div>
+      </div>
+
+      <div id="divAgregarReclamo">
+        <input
+          type="button"
+          value="Agrega tu reclamo aquí"
+          id="btnFormReclamo"
+        >
+      </div>
+    </section>
+    <!-- ============================================= AGREGAR RECLAMOS ========================================= -->
+
+    <section id="idAgregarReclamo">
+      <h2>Agregar Reclamo</h2>
+
+      <form id="idFormAddRec">
+        <ul>
+
+          <li>
+            <label for="inpNombre">Nombre</label>
+            <input type="text" id="inpNombre" placeholder="Tu nombre..." required>
+          </li>
+
+          <li>
+            <label for="inpEmpresa">Empresa</label>
+            <select id="inpEmpresa">
+            </select>
+          </li>
+
+          <li>
+            <label for="txtReclamo">Reclamo:</label>
+            <input
+              type="text"
+              id="txtReclamo"
+              placeholder="El titulo es..." required
+            >
+          </li>
+
+          <li>
+            <label for="inpReclamo"></label>
+            <textarea 
+                          
+              id="inpReclamo"
+              placeholder="y tu reclamo es..." required
+            ></textarea>
+          
+          </li>
+        </ul>
+
+        <input type="button" id="btnAgregarReclamo" value="Agregar">
+      </form>
+
+    </section>
+    <!-- ============================ RECLAMOS INGRESADOS   ========================================= -->
+
+    <section id="idReclamosIngresados" class="idReclamosIngresados">
+      
+      <h3 id="idNoHayReclamos">Reclamos ingresados (los más recientes primero)</h3>
+
+      <div id="idSeparar" class="idSeparar">    
+        <article class="contenedorReclamos">
+          <h4 id="idNroRec" class="idNroRec">Reclamo nro: </h4>
+          <div class="divReclamos" id="divReclamos">
+            <p class="pContenedor"> <span class="spanUser"></span></p>
+            <p class="pContenedor"><span class="spanEmpresa"> </span></p>
+            <p class="pContenedor"></p>
+            <input 
+              type="button"
+              id="btnMePaso"
+              class="btnMePaso"
+              value="¡A mí también me pasó!"
+            ><label for="btnMePaso" id="idContador"></label>
+          </div>
+
+        </article>
+      </div>
+
+    </section>
+    <!-- ============================================= ESTADISTICA ========================================= -->
+    <section id="idEstadisticas">
+      <h2>Estadística</h2>
+      <h3>Empresas seleccionadas</h3>
+
+      <div id="divButtonEstadistica">
+        <input type="button" id="btnStar" value="*">
+      </div>
+      
+      <div id="divRadio">
+        <input type="radio" name="orden" id="idCreciente" checked><label for="idCreciente">Orden nombre creciente</label>
+        <input type="radio" name="orden" id="idDecreciente"><label for="idDecreciente">Orden nombre decreciente</label>
+      </div>
+      <div id="empiezanCon">
+        <p>Empresas que empiezan con T</p>
+      </div>
+
+      <div id="divTable">
+        
+        <table id="idTablaEmpresa">
+
+          <thead>
+            <tr>
+              <th>Nombre</th>
+              <th>Dirección</th>
+              <th>Rubro</th>
+              <th>Cantidad</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>TodoViajes SA</td>
+              <td>Av Italia 51515</td>
+              <td>Viajes</td>
+              <td>4</td>
+            </tr>
+          </tbody>
+
+        </table>
+      </div>
+
+      <div>
+        <h3>Información General</h3>
+        <p id="idCantidad">
+          El promedio de las cantidades considerando todos los reclamos de
+          todas las empresas es: "Aún no se ingresaron datos"
+        </p>
+        <p id="totalEmpresas">Aún no se registraron empresas</p>
+      </div>
+
+      <div>
+        <h3>Empresas sin reclamos</h3>
+        <ul id="idEmpresasSinReclamos">
+          <li >"Aún no se ingresaron datos"</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Rubros con máxima cantidad de reclamos</h3>
+        <ul id="idRubroMaxReclamos">
+          <li>"Aún no se ingresaron datos"</li>
+        </ul>
+      </div>
+
+    </section>
+    <!-- ============================================= AGREGAR EMPRESA ========================================= -->
+    <section id="idAgregarEmpresa">
+      <h2>Agregar Empresa</h2>
+
+      <form method="post" id="idFormAddEmp">
+        <h3>Datos:</h3>
+        
+        <ul>
+          <li>
+            <label for="empresaNombre">Nombre</label>
+            <input type="text" id="empresaNombre" required>
+          </li>
+
+          <li>
+            <label for="empresaDireccion">Dirección</label>
+            <input type="text" id="empresaDireccion" required>
+          </li>
+
+          <li>
+            <label for="inpRubro">Rubro</label>
+            <select id="inpRubro">
+              <option value="viajes">Viajes</option>
+              <option value="restaurantes">Restaurantes</option>
+              <option value="bancos">Bancos</option>
+              <option value="muebles">Muebles</option>
+              <option value="autos">Autos</option>
+              <option value="servicios">Servicios</option>
+              <option value="general">General</option>
+            </select>
+          </li>
+        </ul>
+
+        <input type="button" value="Agregar" id="btnAgregarEmpresa">
+      </form>
+
+    </section>
+ 
+  </body>
+</html>

@@ -1,0 +1,193 @@
+body {
+  margin: 0px;
+  padding: 0px;
+  width: 100%;
+}
+body {
+  background-color: #b0c858;
+}
+header {
+  background-color: #b0c858;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+}
+header img {
+  height: 50px;
+  align-items: center;
+}
+header ul {
+  list-style: none;
+  display: flex;
+}
+
+header ul li {
+  margin: 10px;
+}
+header ul li a {
+  color: #58a22b;
+}
+
+#buscadorSuperior button img {
+  width: 20px;
+  height: 25px;
+}
+#idGestionReclamos {
+  background-color: #ff9f79;
+  width: 100%;
+  height: 320px;
+}
+.datoEstudiante {
+  display: flex;
+  text-align: center center;
+}
+.datoEstudiante img {
+  width: 40px;
+  height: 40px;
+  margin: 5px;
+}
+
+#divAgregarReclamo {
+  display: flex;
+  justify-content: center;
+}
+
+#divAgregarReclamo input {
+  padding: 15px;
+  border-radius: 25px;
+  font-size: 25px;
+  background: linear-gradient(to top, #ff9f79, #b0c858);
+}
+#idAgregarReclamo {
+  background-color: #c39c51;
+  display: flex;
+  flex-direction: column;
+}
+
+#idAgregarReclamo ul {
+  list-style: none;
+  padding: 0px;
+}
+
+#idAgregarReclamo ul li {
+  display: flex;
+}
+
+#idAgregarReclamo ul li label {
+  margin-right: 50px;
+  width: 50px;
+}
+#idAgregarReclamo ul li input {
+  width: 150px;
+}
+#idAgregarReclamo ul li select {
+  width: 157px;
+}
+#inpReclamo {
+  height: 60px;
+  width: 250px;
+  text-align: start;
+}
+#btnAgregarReclamo {
+  margin-left: 100px;
+}
+
+#idReclamosIngresados {
+  background-color: #c07651;
+  height: 100%;
+}
+.divReclamos {
+  background-color: white;
+  width: 90%;
+  height: 150px;
+  border-radius: 25px;
+  margin: 10px 10px;
+  justify-content: flex-start; 
+  margin-left: 30px;
+
+  border: 2px solid black;
+}
+
+.spanUser {
+  
+  background-color: #faa380;
+}
+.spanEmpresa {
+  background-color: #32cc2f;
+}
+.contenedorReclamos {
+  margin-left: 50px;
+}
+.pContenedor{
+  margin-left: 20px;
+}
+.btnMePaso {
+ margin-left: 20px;
+ margin-bottom: 10px;
+}
+.contenedorReclamos label {
+  margin-left: 10px;
+}
+.contenedorReclamos h4,
+.contenedorReclamos div {
+  display: block;
+}
+#divButtonEstadistica,
+#divRadio,
+#empiezanCon {
+  display: flex;
+  justify-content: center;
+}
+#divButtonEstadistica input button{
+  margin: 5px;
+}
+#idEstadisticas {
+  background-color: #c39c51;
+}
+#divRadio {
+  margin-top: 15px;
+}
+table,
+th,
+td {
+  border: black 2px solid;
+}
+table {
+  width: 90%;
+  background-color: white;
+  border-radius: 10px;
+}
+#divTable {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+#idAgregarEmpresa {
+  background-color: #99f997;
+}
+#idAgregarEmpresa ul {
+    list-style: none;
+    padding: 0px;
+    margin: 0px;
+  }
+  
+  #idAgregarEmpresa ul li {
+    display: flex;
+  }
+  
+  #idAgregarEmpresa ul li label {
+    margin-right: 50px;
+    width: 50px;
+  }
+  #btnAgregarEmpresa{
+    margin-left: 100px;
+  }
+  .green {
+    background-color: green;
+  }
+  .imagen-600 {
+    width: 600px;
+    height: 600px;
+  }
+  
